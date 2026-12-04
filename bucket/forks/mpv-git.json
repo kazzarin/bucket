@@ -1,5 +1,5 @@
 {
-    "version": "0.42.0.239-g6a9819831",
+    "version": "0.42.0.248-g97f1d5071",
     "description": "mpv is a free media player for the command line that supports a wide variety of media file formats, audio and video codecs, and subtitle types (Nightly)",
     "homepage": "https://mpv.io",
     "license": "GPL-2.0-or-later OR LGPL-2.1-or-later",
@@ -12,12 +12,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mpv-player/mpv/releases/download/git-release/mpv-v0.42.0-dev-g6a9819831-46259886005-x86_64-pc-windows-msvc.zip",
-            "hash": "a7b13afb4e5a0356c2882bec42251a69a386d58794b854221f74cebdc02f75fc"
+            "url": "https://github.com/mpv-player/mpv/releases/download/git-release/mpv-v0.42.0-dev-g97f1d5071-47133079861-x86_64-pc-windows-msvc.zip",
+            "hash": "14db374263824eb7dd3a3e475750d70cb715f7b91c1f9005a882b6246fae3305"
         },
         "arm64": {
-            "url": "https://github.com/mpv-player/mpv/releases/download/git-release/mpv-v0.42.0-dev-g6a9819831-46259886005-aarch64-pc-windows-msvc.zip",
-            "hash": "514631c7f12b60cd9439d20218afd339ada9b67127d865a05169b4f0ed8439a8"
+            "url": "https://github.com/mpv-player/mpv/releases/download/git-release/mpv-v0.42.0-dev-g97f1d5071-47133079861-aarch64-pc-windows-msvc.zip",
+            "hash": "5a4af4f5dec42c011ea0716cab91655013bb3a1e0d2646d9ec961bf940041b1e"
         }
     },
     "env_add_path": ".",
