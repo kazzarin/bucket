@@ -1,5 +1,5 @@
 {
-    "version": "2.9.211",
+    "version": "2.9.217",
     "description": "A free and open-source PlayStation 2 (PS2) emulator (Nightly)",
     "homepage": "https://pcsx2.net",
     "license": "LGPL-3.0-only OR GPL-3.0-only",
@@ -13,8 +13,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.211/pcsx2-v2.9.211-windows-x64-Qt.7z",
-            "hash": "991c515af0af856a22bab1b7fcbd2811e1f7b402f36913cb7992eea6617f9112"
+            "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.217/pcsx2-v2.9.217-windows-x64-Qt.7z",
+            "hash": "dfef5f1a5bb8d36d2e10ae799d9df9d3c918ec65a580950cb756ddff5d817bfc"
         }
     },
     "pre_install": [
