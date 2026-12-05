@@ -1,10 +1,10 @@
 {
-    "version": "6.2.0",
+    "version": "6.3.0",
     "description": "Pester is a test and mock framework for PowerShell.",
     "homepage": "https://pester.dev",
     "license": "Apache-2.0",
-    "url": "https://cdn.powershellgallery.com/packages/pester.6.2.0.nupkg",
-    "hash": "e6ac7418d4f12500269aaca58ae56cf1caafbbf1afa2cec334e289d1cf50a239",
+    "url": "https://cdn.powershellgallery.com/packages/pester.6.3.0.nupkg",
+    "hash": "cb60972ace947c6f4ca37b4d32fef91b49bfc317bc3a66fddf74d4193fc2a3a2",
     "psmodule": {
         "name": "Pester"
     },
