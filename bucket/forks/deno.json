@@ -1,16 +1,16 @@
 {
-    "version": "2.9.8",
+    "version": "2.9.9",
     "description": "A secure runtime for JavaScript and TypeScript",
     "homepage": "https://deno.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://dl.deno.land/release/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
-            "hash": "b0f654158ad3edaee34cf6aa8d39695f242d3b122753f6fb965261b9c7986f24"
+            "url": "https://dl.deno.land/release/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
+            "hash": "77e69aa3c94aa3f7dd2e0ffdf49257033a55e2492143e261d184450c8188f54e"
         },
         "arm64": {
-            "url": "https://dl.deno.land/release/v2.9.8/deno-aarch64-pc-windows-msvc.zip",
-            "hash": "ef6c1d9d946dd6d52774ec1adbd55abdaab9585ba9d7be269cfe41c022504b5b"
+            "url": "https://dl.deno.land/release/v2.9.9/deno-aarch64-pc-windows-msvc.zip",
+            "hash": "6a4d04224895025b286f55beba6c23af70ceba66057c0cd9d55ba021500ab297"
         }
     },
     "bin": [
