@@ -1,16 +1,16 @@
 {
-    "version": "4.54.3",
+    "version": "4.55.1",
     "description": "A portable command-line YAML processor",
     "homepage": "https://mikefarah.gitbook.io/yq/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_amd64.exe#/yq.exe",
-            "hash": "sha512:67b1b3ad71c4af277d8a8abb6327707bed4546111394147e7c5a9c4598269d20207b009c3036aea72d0216cca5c0e6792c6e294f9c15ef8a53e7b373101b35de"
+            "url": "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_amd64.exe#/yq.exe",
+            "hash": "sha512:509b2b4ac7e414faa4c2c32a95ff01637302460241c9235175fdd32d93dfa6d7b34aff73ed831d6ea9604e396f3b52545e6359415ffe9db74fed68b6c18e0098"
         },
         "32bit": {
-            "url": "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_386.exe#/yq.exe",
-            "hash": "sha512:e9e82e6be191e69f71086925eb7d98c27608eb33a64fdd08aafaf89832d3786207a0f9c4684f3916cd69c0643b2c6bcb0c36cf958b05415b3784a09a7f4552c2"
+            "url": "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_386.exe#/yq.exe",
+            "hash": "sha512:311072cda9398321c39d16cf9511f24f6fe2f4415ce2501868dc63c8c18940f8c704017b8597d76f4bdc29a57b0a70c35bd089fbf560e7a96ba31fa0adcc6553"
         }
     },
     "bin": "yq.exe",
