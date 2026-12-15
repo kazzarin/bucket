@@ -1,17 +1,17 @@
 {
-    "version": "2.1.1793275035-1",
+    "version": "2.1.1795877850-1",
     "description": "Just-In-Time Compiler (JIT) for the Lua programming language.",
     "homepage": "https://luajit.org/luajit.html",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://mirror.msys2.org/mingw/clang64/mingw-w64-clang-x86_64-luajit-2.1.1793275035-1-any.pkg.tar.zst",
-            "hash": "d029dd03c27bbd02eb47ad6bd8dc260034efcb96e9ac232eb532453ccf615243",
+            "url": "https://mirror.msys2.org/mingw/clang64/mingw-w64-clang-x86_64-luajit-2.1.1795877850-1-any.pkg.tar.zst",
+            "hash": "0727d930e575b44e5908f882b4f7e8f5e6498849e1340bfd7e4384c6a2721070",
             "extract_dir": "clang64"
         },
         "arm64": {
-            "url": "https://mirror.msys2.org/mingw/clangarm64/mingw-w64-clang-aarch64-luajit-2.1.1793275035-1-any.pkg.tar.zst",
-            "hash": "b09e69ee408ccbe16fe855d2eb9fa45c934e302ad5ef9d99aea8eec8a2e34fd0",
+            "url": "https://mirror.msys2.org/mingw/clangarm64/mingw-w64-clang-aarch64-luajit-2.1.1795877850-1-any.pkg.tar.zst",
+            "hash": "c6d76ca896cf49b012cbcb16a827bfaaae542fd0115e863b55e9d3b110dc7609",
             "extract_dir": "clangarm64"
         }
     },
