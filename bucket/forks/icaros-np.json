@@ -1,10 +1,10 @@
 {
-    "version": "4.0.0a1",
+    "version": "4.0.0b1",
     "description": "Collection of shell extensions that provide File Explorer thumbnails for a variety of video formats (Prerelease)",
     "homepage": "https://github.com/Xanashi/Icaros",
     "license": "Freeware",
-    "url": "https://github.com/Xanashi/Icaros/releases/download/v4.0.0a1/Icaros_v4.0.0_a1.zip",
-    "hash": "79b25c3ac0518c286142c281e11ec583437d14fb30ff212b7c6cede93647f2aa",
+    "url": "https://github.com/Xanashi/Icaros/releases/download/v4.0.0b1/Icaros_v4.0.0_b1.zip",
+    "hash": "c6599011a4b2bdb456587c2e5f0adf4a8285515798f910c87dfa527e98de964b",
     "pre_install": [
         "if (!(is_admin)) {",
         "    error \"Administrator rights are required to install $app.\"",
