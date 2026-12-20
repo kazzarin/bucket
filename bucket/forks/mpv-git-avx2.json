@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.19-af46702b05",
+    "version": "2026.12.20-ec87451370",
     "description": "mpv is a free media player for the command line that supports a wide variety of media file formats, audio and video codecs, and subtitle types (AVX2; Nightly)",
     "homepage": "https://mpv.io",
     "license": "GPL-2.0-or-later OR LGPL-2.1-or-later",
@@ -12,8 +12,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2026-12-19-af46702b05/mpv-x86_64-v3-20261219-git-af46702b05.7z",
-            "hash": "bf421299004403d756abb94e31c7c72b2dfaaaeaf3977285a0f29ebcda870c2c"
+            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2026-12-20-ec87451370/mpv-x86_64-v3-20261220-git-ec87451370.7z",
+            "hash": "f62444cf39b23ad55b8c00f580f8229bcb964942908d1c5b80bece71f4592ae6"
         }
     },
     "pre_install": "Remove-Item \"$dir\\updater.bat\", \"$dir\\installer\\updater.ps1\"",
