@@ -1,18 +1,18 @@
 {
-    "version": "13.70",
+    "version": "13.71",
     "description": "A command-line application for reading, writing and editing meta information in a wide variety of files.",
     "homepage": "https://exiftool.org",
     "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
     "architecture": {
         "64bit": {
-            "url": "https://sourceforge.net/projects/exiftool/files/exiftool-13.70_64.zip",
-            "hash": "sha1:07a80f523222d6f9625f680648750ae9af788db3",
-            "extract_dir": "exiftool-13.70_64"
+            "url": "https://sourceforge.net/projects/exiftool/files/exiftool-13.71_64.zip",
+            "hash": "sha1:f8f84b336d750796f585f426ff467fe198a3b0cc",
+            "extract_dir": "exiftool-13.71_64"
         },
         "32bit": {
-            "url": "https://sourceforge.net/projects/exiftool/files/exiftool-13.70_32.zip",
-            "hash": "sha1:a07e32188f0413c17dc3193e51f6386faed97c99",
-            "extract_dir": "exiftool-13.70_32"
+            "url": "https://sourceforge.net/projects/exiftool/files/exiftool-13.71_32.zip",
+            "hash": "sha1:b87fad1f8352e8a3d8f5e041f155984de523b0cd",
+            "extract_dir": "exiftool-13.71_32"
         }
     },
     "pre_install": "Copy-Item \"$dir\\exiftool(-k).exe\" \"$dir\\exiftool.exe\"",
