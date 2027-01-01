@@ -1,5 +1,5 @@
 {
-    "version": "2026.3.2.2",
+    "version": "2026.3.2.3",
     "description": "The official IDE for Android development, which includes everything you need to build Android apps (Canary)",
     "homepage": "https://developer.android.com/studio/preview",
     "license": {
@@ -11,8 +11,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://edgedl.me.gvt1.com/android/studio/ide-zips/2026.3.2.2/android-studio-stingray2-canary2-windows.zip",
-            "hash": "f1651f11b7f337bfa266a99e0580576f0a3eef20f6ffa5773010cf3d0771b171",
+            "url": "https://edgedl.me.gvt1.com/android/studio/ide-zips/2026.3.2.3/android-studio-stingray2-canary3-windows.zip",
+            "hash": "c0c2b2285dcba8669a1008b0ee56a4c9bf50a6d7b3bb96887eef9492c1248bc5",
             "shortcuts": [
                 [
                     "bin\\studio64.exe",
